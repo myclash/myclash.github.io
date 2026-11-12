@@ -1,4 +1,4 @@
-# 「11月5日」最高速度22.9M/S，2025年V2ray节点/Shadowrocket节点/Singbox节点/SSR节点/Clash节点每天更新免费节点链接地址  更新时间 2026-11-05 11:08:41
+# 「11月12日」最高速度22.6M/S，2026年Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点每天更新免费节点链接地址  更新时间 2026-11-12 08:24:24
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://myclash.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://myclash.github.io/uploads/2026/11/0-20261105.yaml
-- https://myclash.github.io/uploads/2026/11/1-20261105.yaml
-- https://myclash.github.io/uploads/2026/11/2-20261105.yaml
-- https://myclash.github.io/uploads/2026/11/3-20261105.yaml
-- https://myclash.github.io/uploads/2026/11/4-20261105.yaml
+- https://myclash.github.io/uploads/2026/11/0-20261112.yaml
+- https://myclash.github.io/uploads/2026/11/1-20261112.yaml
+- https://myclash.github.io/uploads/2026/11/2-20261112.yaml
+- https://myclash.github.io/uploads/2026/11/3-20261112.yaml
+- https://myclash.github.io/uploads/2026/11/4-20261112.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://myclash.github.io/uploads/2026/11/0-20261105.txt
-- https://myclash.github.io/uploads/2026/11/1-20261105.txt
-- https://myclash.github.io/uploads/2026/11/2-20261105.txt
-- https://myclash.github.io/uploads/2026/11/3-20261105.txt
-- https://myclash.github.io/uploads/2026/11/4-20261105.txt
+- https://myclash.github.io/uploads/2026/11/0-20261112.txt
+- https://myclash.github.io/uploads/2026/11/1-20261112.txt
+- https://myclash.github.io/uploads/2026/11/2-20261112.txt
+- https://myclash.github.io/uploads/2026/11/3-20261112.txt
+- https://myclash.github.io/uploads/2026/11/4-20261112.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://myclash.github.io/uploads/2026/11/20261105.json
+- https://myclash.github.io/uploads/2026/11/20261112.json
 
 ## 更多Clash节点订阅 ：
 
